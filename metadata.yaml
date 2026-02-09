@@ -1,0 +1,6 @@
+name: astrbot_plugin_wakatime
+display_name: wakatime
+desc: WakaTime 数据查询与绑定插件，支持 OAuth 绑定和编码统计查看。
+version: v1.0.0
+author: hanbings
+repo: https://github.com/hanbings/astrbot_plugin_wakatime

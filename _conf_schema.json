@@ -1,0 +1,59 @@
+{
+  "wakatime_client_id": {
+    "description": "WakaTime OAuth App ID",
+    "type": "string",
+    "hint": "在 WakaTime 开发者设置 (https://wakatime.com/apps) 中创建 OAuth App 获取"
+  },
+  "wakatime_client_secret": {
+    "description": "WakaTime OAuth App Secret",
+    "type": "string",
+    "hint": "在 WakaTime 开发者设置中创建 OAuth App 获取"
+  },
+  "wakatime_callback_url": {
+    "description": "OAuth 回调地址",
+    "type": "string",
+    "hint": "例如 https://kaisai.hanbings.io/plugins/wakatime/oauth/callback，需要与 WakaTime OAuth App 中配置的回调地址一致"
+  },
+  "wakatime_base_url": {
+    "description": "WakaTime 授权基础 URL",
+    "type": "string",
+    "hint": "如果使用自定义域名代理，填写代理地址（如 https://waka.yourdomain.com），否则填写 https://wakatime.com",
+    "default": "https://wakatime.com"
+  },
+  "callback_server_host": {
+    "description": "OAuth 回调 HTTP 服务器监听地址",
+    "type": "string",
+    "default": "0.0.0.0",
+    "hint": "回调服务器绑定的 IP 地址"
+  },
+  "callback_server_port": {
+    "description": "OAuth 回调 HTTP 服务器监听端口",
+    "type": "int",
+    "default": 8587,
+    "hint": "回调服务器监听的端口号"
+  },
+  "pg_host": {
+    "description": "PostgreSQL 主机地址",
+    "type": "string",
+    "default": "localhost"
+  },
+  "pg_port": {
+    "description": "PostgreSQL 端口",
+    "type": "int",
+    "default": 5432
+  },
+  "pg_user": {
+    "description": "PostgreSQL 用户名",
+    "type": "string",
+    "default": "postgres"
+  },
+  "pg_password": {
+    "description": "PostgreSQL 密码",
+    "type": "string"
+  },
+  "pg_database": {
+    "description": "PostgreSQL 数据库名",
+    "type": "string",
+    "default": "wakatime"
+  }
+}
